@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MySongBook Tools</title>
+  <meta name="description" content="Local tools for organizing SongBook Pro songs, folders, playlists, BPM metadata, and SongBook for Groups diagnostics.">
+  <style>
+    :root {
+      color-scheme: light;
+      --text: #111827;
+      --muted: #4b5563;
+      --border: #d8dee9;
+      --accent: #2563eb;
+      --bg: #f8fafc;
+      --panel: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.55;
+    }
+    main {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 48px 20px;
+    }
+    header {
+      margin-bottom: 28px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(34px, 6vw, 56px);
+      line-height: 1.05;
+      letter-spacing: 0;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 22px;
+    }
+    p {
+      margin: 0 0 14px;
+      color: var(--muted);
+      font-size: 17px;
+    }
+    section {
+      padding: 22px;
+      margin: 16px 0;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--panel);
+    }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+    a {
+      color: var(--accent);
+      font-weight: 700;
+    }
+    footer {
+      margin-top: 26px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>MySongBook Tools</h1>
+      <p>Local desktop tools for organizing a SongBook Pro library, building playlists, checking SongBook for Groups data, and preparing BPM metadata safely.</p>
+    </header>
+
+    <section>
+      <h2>What This Project Does</h2>
+      <ul>
+        <li>Organizes SongBook Pro songs into folders.</li>
+        <li>Builds playlists from configurable local rules.</li>
+        <li>Compares local songs with SongBook for Groups records.</li>
+        <li>Stages BPM candidates before writing them to the local database.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>BPM Metadata</h2>
+      <p>BPM lookup features may use GetSongBPM data as one source of tempo candidates. Candidates are reviewed locally before any database write.</p>
+      <p>BPM data lookup powered by <a href="https://getsongbpm.com/" rel="noopener">GetSongBPM</a>.</p>
+    </section>
+
+    <footer>
+      <p>This is an independent local tooling project and is not affiliated with SongBook Pro or GetSongBPM.</p>
+    </footer>
+  </main>
+</body>
+</html>
